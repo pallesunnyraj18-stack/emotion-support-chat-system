@@ -86,7 +86,15 @@ emotion-support-chat-system/
 
 ### Chat Room
 ![Chat Room](Screenshot%202026-12-22%20190846.png)
+## Project Screenshots
 
+![Screenshot 1](Screenshot%202026-12-22%20190708.png)
+
+![Screenshot 2](Screenshot%202026-12-22%20190753.png)
+
+![Screenshot 3](Screenshot%202026-12-22%20190815.png)
+
+![Screenshot 4](Screenshot%202026-12-22%20190846.png)
 ## Project Purpose
 
 Together aims to provide a supportive digital community where people can communicate, share experiences, and explore helpful wellbeing resources.
