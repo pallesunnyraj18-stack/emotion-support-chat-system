@@ -1,37 +1,91 @@
-# Together — Emotion Support Community
+# Together – Emotion Support Community
 
-A modern Django web application for supportive community conversations. It includes a landing page, account registration and login, a member dashboard, community chat rooms, real-time messaging with Django Channels/WebSockets, and a self-care resources page.
+A modern web-based Emotion Support Community built with Python and Django. Together provides a welcoming online space where users can connect, communicate, and access mental wellness resources.
 
 ## Features
-- Responsive, modern interface with gradient hero backgrounds and accessible contrast
-- User registration, login and logout
-- Member dashboard and community rooms
-- Real-time room messaging with WebSockets
-- Recent message history stored in SQLite
-- Helpful emotional-wellness resource cards
-- Django admin for managing rooms, messages and resources
 
-## Run on Windows
-Use Python 3.8–3.11.
+- User registration and secure login
+- Personalized user dashboard
+- Real-time communication using WebSockets
+- Dedicated emotional support chat rooms
+- Persistent chat message storage
+- Mental wellness and self-care resources
+- Responsive and modern user interface
+- Django administration panel
 
-```cmd
-py -3.11 -m venv .venv
-.venv\Scripts\activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-python manage.py migrate
-python manage.py seed_rooms
-python manage.py createsuperuser
-python manage.py runserver
+## Technology Stack
+
+- **Frontend:** HTML, CSS
+- **Backend:** Python, Django
+- **Real-time Communication:** Django Channels, WebSockets
+- **Database:** SQLite
+- **ASGI Server:** Daphne
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/pallesunnyraj18-stack/emotion-support-chat-system.git
+cd emotion-support-chat-system
 ```
 
-Open http://127.0.0.1:8000/
+### 2. Install dependencies
 
-## Admin
-Visit http://127.0.0.1:8000/admin/ and sign in with the superuser created above.
+```bash
+py -3.11 -m pip install -r requirements.txt
+```
 
-## Important
-This project is a peer-support community prototype, not a crisis service or a substitute for professional mental-health care. Do not share sensitive personal information. If someone is in immediate danger, contact local emergency services or a trusted professional.
+### 3. Apply database migrations
 
-## Tech stack
-Python, Django, Django Channels, WebSockets, HTML, CSS, JavaScript and SQLite.
+```bash
+py -3.11 manage.py migrate
+```
+
+### 4. Load starter data
+
+```bash
+py -3.11 manage.py seed_rooms
+```
+
+### 5. Start the development server
+
+```bash
+py -3.11 manage.py runserver
+```
+
+Open your browser at:
+
+http://127.0.0.1:8000/
+
+## Project Structure
+
+```text
+emotion-support-chat-system/
+├── chat/
+├── config/
+├── static/
+│   └── chat/
+├── templates/
+│   ├── chat/
+│   └── registration/
+├── manage.py
+├── requirements.txt
+└── README.md
+```
+
+## Project Purpose
+
+Together aims to provide a supportive digital community where people can communicate, share experiences, and explore helpful wellbeing resources.
+
+**Disclaimer:** This is an educational peer-support prototype, not a substitute for professional mental health care or emergency services.
+
+## Author
+
+**Sunny Raj Palle**
+
+GitHub: https://github.com/pallesunnyraj18-stack
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
