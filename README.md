@@ -75,26 +75,21 @@ emotion-support-chat-system/
 ```
 ## Project Screenshots
 
-### Home Page
-![Home Page](Screenshot%202026-12-22%20190708.png)
+### 1. Join Community Page
+![Join Community](./Screenshot%202026-12-22%20190708.png)
 
-### Login Page
-![Login Page](Screenshot%202026-12-22%20190753.png)
+### 2. Sign In Page
+![Sign In](./Screenshot%202026-12-22%20190846.png)
 
-### Dashboard
-![Dashboard](Screenshot%202026-12-22%20190815.png)
+### 3. Sign Up Page
+![Sign Up](./Screenshot%202026-12-22%20190940.png)
 
-### Chat Room
-![Chat Room](Screenshot%202026-12-22%20190846.png)
-## Project Screenshots
+### 4. Wellbeing Resources
+![Wellbeing Resources](./Screenshot%202026-12-22%20191203.png)
 
-![Screenshot 1](Screenshot%202026-12-22%20190708.png)
+### 5. Dashboard
+![Dashboard](./Screenshot%202026-12-22%20191227.png)
 
-![Screenshot 2](Screenshot%202026-12-22%20190753.png)
-
-![Screenshot 3](Screenshot%202026-12-22%20190815.png)
-
-![Screenshot 4](Screenshot%202026-12-22%20190846.png)
 ## Project Purpose
 
 Together aims to provide a supportive digital community where people can communicate, share experiences, and explore helpful wellbeing resources.
