@@ -73,6 +73,19 @@ emotion-support-chat-system/
 ├── requirements.txt
 └── README.md
 ```
+## Project Screenshots
+
+### Home Page
+![Home Page](Screenshot%202026-12-22%20190708.png)
+
+### Login Page
+![Login Page](Screenshot%202026-12-22%20190753.png)
+
+### Dashboard
+![Dashboard](Screenshot%202026-12-22%20190815.png)
+
+### Chat Room
+![Chat Room](Screenshot%202026-12-22%20190846.png)
 
 ## Project Purpose
 
